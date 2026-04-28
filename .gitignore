@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# secrets
+config.py
+.env
+
+# databases
+*.db
+
+# chroma memory
+chroma/
+
+# OS junk
+.DS_Store
